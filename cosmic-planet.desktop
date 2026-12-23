@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=ADHcosmic-planet
+GenericName=Space Exploration Game
+Comment=4-act procedural space exploration game with 18 planets and Eco mode
+Exec=cosmic-planet
+Icon=cosmic-planet
+Terminal=false
+Categories=Game;AdventureGame;
+StartupWMClass=CosmicPlanet
